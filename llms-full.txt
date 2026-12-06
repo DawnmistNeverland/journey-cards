@@ -3845,7 +3845,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(<App />);
  *
  *   [vars]
  *   # ALLOW_ORIGIN = "https://your-frontend.example"  # 默认 "*"；上线建议钉死自己的域名
- *   # TIMEZONE     = "Asia/Shanghai"                  # year 缺省值按哪个时区算，默认 UTC
+ *   # TIMEZONE     = "Asia/Taipei"                  # year 缺省值按哪个时区算，默认 UTC
  *   # PUBLIC_BASE  = "https://journeys.example.com"   # 填了就返回绝对 URL，跨域前端用得上
  *   # REQUIRE_MEDIA_TOKEN = "1"                       # 照片/音频也要 ?token=，默认公开
  *
